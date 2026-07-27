@@ -1,0 +1,8 @@
+{
+  "name": "Caderneta DD",
+  "description": "Caderneta de cromos digital interactiva com capa personalizada, abertura de livro, orientações vertical e horizontal, gestão por palavra-passe e salvaguarda automática de dados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
